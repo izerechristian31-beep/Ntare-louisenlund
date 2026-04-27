@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ntare Louisenlund School</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #004080;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    nav {
+      background: #003366;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 10px;
+    }
+    nav a {
+      color: #fff;
+      margin: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+      background: #fff;
+      margin-bottom: 20px;
+      border-radius: 5px;
+    }
+    h2 {
+      color: #004080;
+    }
+    footer {
+      background: #003366;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+    }
+    .btn {
+      display: inline-block;
+      background: #004080;
+      color: #fff;
+      padding: 10px 15px;
+      margin-top: 10px;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+    .btn:hover {
+      background: #0066cc;
+    }
+
+    /* Grid for "Why NLS" section */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .grid-item {
+      background: #eef4fb;
+      padding: 15px;
+      border-radius: 5px;
+    }
+
+    /* Flex for contact buttons */
+    .contact-buttons {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-top: 15px;
+    }
+    .contact-buttons .btn {
+      flex: 1;
+      text-align: center;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.5em;
+      }
+      nav {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Ntare Louisenlund School</h1>
+    <p>Empowering Internationally-Minded Leaders for Tomorrow</p>
+  </header>
+
+  <nav>
+    <a href="#message">Message</a>
+    <a href="#about">About Us</a>
+    <a href="#why">Why NLS?</a>
+    <a href="#global">Global Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="message">
+    <h2>Message from the Head of School</h2>
+    <p>Welcome to NLS! Ntare Louisenlund School is all about creating personal educational stories... </p>
+    <p><strong>Yours faithfully,<br>Damien Paul Vassallo<br>Head of School</strong></p>
+  </section>
+
+  <section id="about">
+    <h2>About Ntare Louisenlund School</h2>
+    <p>Ntare Louisenlund School is the leading boarding school in Rwanda, offering an international curriculum with a STEM focus.</p>
+    <a href="#" class="btn">Learn More About Us</a>
+  </section>
+
+  <section id="why">
+    <h2>Why NLS?</h2>
+    <div class="grid">
+      <div class="grid-item">
+        <h3>Student-centered learning</h3>
+        <p>Active, student-centered learning with a personalized programme, mentoring, and learner portfolio.</p>
+      </div>
+      <div class="grid-item">
+        <h3>Collaboration</h3>
+        <p>Wide range of co-curricular activities to educate the whole person, teamwork, and communication skills.</p>
+      </div>
+      <div class="grid-item">
+        <h3>STEM excellence</h3>
+        <p>High quality infrastructure, focus on 21st century skills, and preparation for the future.</p>
+      </div>
+      <div class="grid-item">
+        <h3>🇩🇪 Our German Connection</h3>
+        <p>We’re proud of our partnership with Germany, rooted in purpose, culture, and growth.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="global">
+    <h2>Global Education at NLS</h2>
+    <p>At Ntare Louisenlund, students are prepared to be globally aware, culturally agile, and equipped to lead in an interconnected world.</p>
+    <h3>Model United Nations (MUN)</h3>
+    <p>Training articulate diplomats, skilled negotiators, and informed global citizens.</p>
+    <h3>Round Square IDEALS</h3>
+    <p>Internationalism, Democracy, Environmentalism, Adventure, Leadership, and Service shape our curriculum and culture.</p>
+    <h3>Student International Affairs Program</h3>
+    <p>Connecting students to global issues through partnerships, dialogues, and service projects.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Phone: +250 795 305 147</p>
+    <p>Email: info@ntare-louisenlund.org</p>
+    <p>Website: www.ntare-louisenlund.org</p>
+    <div class="contact-buttons">
+      <a href="#" class="btn">Apply Now</a>
+      <a href="#" class="btn">Donate Now</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© Ntare Louisenlund School 2026 | Facebook | Twitter | YouTube | Instagram</p>
+  </footer>
+</body>
+</html>
